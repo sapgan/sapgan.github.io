@@ -1,4 +1,8 @@
-name: Saptarshi Gan, Horrible Hacker
+name: Saptarshi Gan
+url: https://sappygan.in
+employer: Millennium
+location: Mumbai
+description: Saptarshi Gan builds low-latency software for financial markets.
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
 
