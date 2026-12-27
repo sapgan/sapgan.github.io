@@ -1,22 +1,15 @@
 ---
 layout: default
-title: Landing Page 
-cv: passive
-notes: passive
+title: Software Developer
 contact: passive
-description: Saptarshi Gan is a Financial Trader, Software Developer, Music Enthusiast, and Web Noodler living and working in Mumbai.
 ---
-<!-- <div class="jumbotron"> -->
-<div class="row marketing">
-	<div class="col-sm-4">
-	<img  class="img-circle avatar" width=200px height=200px alt="Saptarshi Gan" src="img/sapgan-200px.jpg">
-	</div>
-	<div itemscope itemtype="http://data-vocabulary.org/Person" class="col-sm-8">
-	<p class="lead">Hi, I'm <span itemprop="name">Saptarshi Gan</span> and I write scalable, low latency softwares for both financial industry and product based companies. </p>
-	<p>I get by as a <span itemprop="title">software developer</span>, <span itemprop="title">security enthusiast</span>, <span itemprop="title">web developer</span> and music enthusiast living in <span itemprop="address" itemscope
-    itemtype="http://data-vocabulary.org/Address"> <span itemprop="locality">Mumbai</span>, <span itemprop="region">Maharashtra</span></span> and working for <a href="http://www.alpha-grep.com">Alphagrep Securities</a>.</p>
-
-	<p>I'm also available for hire as a <span itemprop="title">freelance web developer, or consultant</span>. <a href="contact">Drop me a line</a> about your project if you're interested in working with me.</p>
-	</div>
-</div>
-<!-- </div> -->
+<main class="row marketing">
+  <div class="col-sm-4">
+    <img class="img-circle avatar" width="200" height="200" alt="{{ site.name | escape }}" src="/img/sapgan-200px.jpg">
+  </div>
+  <div class="col-sm-8">
+    <p class="lead">Hi, I'm {{ site.name | escape }}. I build low-latency software for financial markets.</p>
+    <p>I work at {{ site.employer | escape }} and live in {{ site.location | escape }}. Outside work, I'm interested in security, web development and music.</p>
+    <p><a href="/contact/">Get in touch</a> if you'd like to talk about software or share a project.</p>
+  </div>
+</main>
